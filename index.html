@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Rubik's Cube</title>
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div id="ui">
+        <div id="moveDisplay">—</div>
+
+        <div id="buttons">
+            <button id="helpBtn">How to Play</button>
+            <button id="resetBtn">Reset</button>
+        </div>
+    </div>
+
+    <div id="helpPanel" class="hidden">
+        <div class="helpContent">
+            <h2>Controls</h2>
+
+            <p>Drag empty space to rotate the cube.</p>
+            <p>Swipe directly on a face to rotate a layer.</p>
+            <p>Supports outer and middle layer turns.</p>
+
+            <button id="closeHelp">Close</button>
+        </div>
+    </div>
+
+    <canvas id="scene"></canvas>
+
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>
